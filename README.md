@@ -55,8 +55,8 @@ The buttons use the Arduino's internal pull-ups, so they need no resistors.
 
 ## Schematic
 
-- `dino_game.kicad_sch`: KiCad schematic (KiCad 7 or newer)
-- `dino_game.pdf`: printable copy
+<img width="1137" height="812" alt="image" src="https://github.com/user-attachments/assets/0477f8c1-84c0-4ab6-a3b3-66325f5ad61e" />
+
 
 ## Upload
 
