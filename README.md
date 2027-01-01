@@ -1,3 +1,4 @@
+
 # Dino Run on an 8x8 LED Matrix
 
 A version of the Chrome dinosaur game for the Arduino Uno, played on a 1588BS 8x8 LED matrix with one button.
@@ -56,6 +57,11 @@ The buttons use the Arduino's internal pull-ups, so they need no resistors.
 ## Schematic
 
 <img width="1137" height="812" alt="image" src="https://github.com/user-attachments/assets/0477f8c1-84c0-4ab6-a3b3-66325f5ad61e" />
+## Demo
+
+
+https://github.com/user-attachments/assets/1c4aaae1-b922-43c0-89fe-bd7642b31a66
+
 
 
 ## Upload
